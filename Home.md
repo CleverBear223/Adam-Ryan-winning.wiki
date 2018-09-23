@@ -1,0 +1,3 @@
+Welcome to the Adam-Ryan-winning wiki!
+
+Ryan and Adam are working together to create an application that can keep track of inventory of produce for a grocery store by tracking purchases and removing those items from the inventory database automatically. Our application will be able to provide several reports while also sending alerts by email when an item is getting low. This is a work in progress so stay tuned for further updates and improvements.
